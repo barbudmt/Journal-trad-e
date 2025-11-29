@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ژورنال ترید PWA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="root">
+        <h1>ژورنال ترید PWA</h1>
+        <p>برای استفاده، روی دکمه «افزودن ترید جدید» بزنید و اطلاعات خود را وارد کنید.</p>
+        <div id="trade-form">
+            <input id="pair" placeholder="جفت‌ارز">
+            <input id="direction" placeholder="جهت (Buy/Sell)">
+            <input id="entry" type="number" placeholder="Entry">
+            <input id="exit" type="number" placeholder="Exit">
+            <textarea id="notes" placeholder="یادداشت"></textarea>
+            <button id="saveBtn">ذخیره ترید</button>
+        </div>
+        <h2>لیست تریدها</h2>
+        <div id="trade-list"></div>
+    </div>
+
+    <script src="idb.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

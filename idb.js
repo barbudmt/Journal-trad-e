@@ -1,0 +1,1 @@
+// placeholder برای future استفاده از IndexedDB اگر خواستی ارتقا بدیم
